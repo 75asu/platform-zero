@@ -6,6 +6,11 @@
 
 Each lab is self-contained: clone it, point it at a machine, `make up`, break it, `make down`. **No secrets ever touch the repo** -- every `.env` is gitignored.
 
+<p align="center">
+  <a href="docs/demo/platform-zero-demo.mp4"><img alt="Terminal recording of awslab: terragrunt apply, an S3 upload, and the Lambda log it triggers" src="docs/demo/platform-zero-preview.webp" width="800"></a><br>
+  <sub>awslab: Terraform creates settings in a local AWS emulator, then an uploaded file triggers a Lambda function. Waiting time is cut. <a href="docs/demo/platform-zero-demo.mp4">Watch the full video</a>.</sub>
+</p>
+
 ## Labs
 
 | Lab | What it is | Start |
